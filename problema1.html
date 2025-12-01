@@ -1,9 +1,8 @@
-
 <meta charset="UTF-8">
 <script>
   // NOMES DOS INTEGRANTES DA EQUIPE:
 
-  
+
   /* PROBLEMA 1: Programe as seguintes funções:
 
 f(x) = -3x^2 + 4x + 1
@@ -22,14 +21,24 @@ dê uma olhada no arquivo "atividade_programacao-1info3.pdf" para maior clareza.
 */
 
 
-// Função
+  // Função
+  function f(x) {
+    return -3 * x ** 2 + 4 * x + 1;
+  }
+  function g(x) {
+    if (x <= 1) {
+      return 3 * x ** 2 - 8 * x;
+    } else {
+      return -7 * x + 2;
+    }
+  }
+  // Aplicação
+  let rF = f(-8);
+  let rG = g(2);
 
 
-// Aplicação
+  // Mostra resultado
+  alert(`f(-8) =  ${rF} \ng(2) =  ${rG}`);
 
 
-
-// Mostra resultado
-
-  
 </script>
